@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paisa · Personal Finance</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="orb orb-a"></div><div class="orb orb-b"></div>
+<div id="toast"></div>
+
+<header class="nav glass" id="nav" hidden>
+  <span class="brand">Paisa</span>
+  <nav>
+    <button data-view="dashboard">Dashboard</button>
+    <button data-view="transactions">Transactions</button>
+    <button data-view="categories">Categories</button>
+    <button data-view="profile">Profile</button>
+    <button id="logout">Log out</button>
+  </nav>
+</header>
+<main class="wrap" id="view"></main>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
